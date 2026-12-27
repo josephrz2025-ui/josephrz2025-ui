@@ -1,7 +1,7 @@
 
 <p align="center">
   <!-- Aquí puedes poner un banner propio o un encabezado de texto -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:58a6ff&height=120&section=header&text=Full%20Stack%20%26%20Cybersecurity&fontSize=28&fontColor=ffffff" alt="Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:58a6ff&height=120&section=header&text=Full%20Stack%20%26%20Cybersecurity&fontSize=28&fontColor=ffffff" alt="Banner" /> hola soy Joseph
 </p>
 
 <div>
