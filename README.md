@@ -1,40 +1,36 @@
-# Portafolio de Jose Rodríguez
+# Hola, soy Jose Rodríguez 👋
 
-Página personal hecha solo con **HTML, CSS y JavaScript** (sin frameworks).
-Se adapta a celular y PC, y tiene modo claro y oscuro.
+Estudiante de Informática en la UBV (Venezuela). Ya soy TSU y estoy cursando Ingeniería.
+Hago aplicaciones web y de escritorio con HTML, CSS, JavaScript y Python.
 
-## Archivos
+- 📍 Punto Fijo, Falcón, Venezuela · Zona horaria GMT−4
+- 💼 Busco mi primer trabajo remoto como desarrollador web junior
+- 🗣️ Español (nativo) · Inglés (básico)
+- 🌐 Portafolio: [josephrz2025-ui.github.io](https://josephrz2025-ui.github.io/)
+- 📫 [LinkedIn](https://www.linkedin.com/in/joseph-rodr%C3%ADguez-710035444) · josephrz2025@hotmail.com
 
-| Archivo      | Para qué sirve                                         |
-|--------------|--------------------------------------------------------|
-| `index.html` | El contenido: textos, proyectos, experiencia, contacto |
-| `styles.css` | Los colores, tamaños y el diseño                       |
-| `script.js`  | Modo claro/oscuro, menú en celular y sección activa    |
+## Proyectos
 
-## Verla en tu computadora
+| Proyecto | Qué hace | Tecnologías | Demo |
+| --- | --- | --- | --- |
+| [Organizador personal](https://github.com/josephrz2025-ui/app-organizador) | Rutinas con racha, tareas por proyecto y prioridad, metas con fecha límite, inventario y notas. Funciona en celular y PC. | HTML, CSS, JavaScript | [Probar](https://josephrz2025-ui.github.io/app-organizador/) |
+| [Mi portafolio](https://github.com/josephrz2025-ui/josephrz2025-ui.github.io) | Página personal con modo claro y oscuro, adaptable a celular y PC, sin frameworks. | HTML, CSS, JavaScript | [Ver](https://josephrz2025-ui.github.io/) |
+| [App Anti-Estafas](https://github.com/josephrz2025-ui/app-anti-estafas-) | App interactiva que enseña cómo funcionan las estafas más comunes y cómo evitarlas. Funciona sin conexión. | HTML, CSS, JavaScript | (próximamente) |
+| [NoxLedger](https://github.com/josephrz2025-ui/NoxLedger-proyecto) | Organizador con tareas, metas, finanzas, fitness y estadísticas. Versión web y Android. | JavaScript, Vite, Capacitor | (próximamente) |
+| Sistema de registro (próximamente) | App de escritorio para registrar y consultar datos con base de datos local. | Electron, Node.js, SQLite | — |
 
-Haz doble clic en `index.html` y se abre en tu navegador.
+## Tecnologías
 
-## Cambiar cosas
+- **Lenguajes:** HTML · CSS · JavaScript · Python
+- **Escritorio y datos:** Node.js · Electron · SQLite
+- **Herramientas:** Git · GitHub · VS Code · Linux
 
-- **Textos:** abre `index.html` con VS Code y busca la sección (cada una tiene un comentario como `<!-- PROYECTOS -->`).
-- **Agregar un proyecto:** copia un bloque `<article class="proyecto"> ... </article>` y cambia título, texto, tecnologías y enlace. Hay una tarjeta "Próximamente" lista para reemplazar.
-- **Colores:** en `styles.css`, cambia las variables que están al inicio (`--acento` es el color principal).
+## Aprendiendo ahora
 
-## Subirla gratis a GitHub Pages
+Ciberseguridad y Linux (Kali), y desarrollo de apps Android.
 
-1. Entra a GitHub y crea un repositorio nuevo **público** llamado exactamente
-   `josephrz2025-ui.github.io`
-   (así tu página quedará en `https://josephrz2025-ui.github.io`).
-2. En el repositorio, toca **Add file → Upload files**.
-3. Arrastra `index.html`, `styles.css`, `script.js` y `README.md`. Toca **Commit changes**.
-4. Ve a **Settings → Pages**. En **Branch** elige `main` y la carpeta `/ (root)`. Toca **Save**.
-5. Espera 1 o 2 minutos y abre `https://josephrz2025-ui.github.io`.
+---
 
-Si prefieres otro nombre de repositorio (por ejemplo `portafolio`), la dirección será
-`https://josephrz2025-ui.github.io/portafolio/`.
+### English (short)
 
-## Después de subirla
-
-- Pon el enlace en tu perfil de GitHub (campo **Website**), en LinkedIn y en tu CV.
-- Cada vez que cambies un archivo, súbelo otra vez al repositorio y la página se actualiza sola.
+Hi, I'm Jose, a Computer Science student from Venezuela (UBV). I build web and desktop apps with HTML, CSS, JavaScript and Python. I'm looking for my first remote junior developer role. My English is basic and I'm improving it every week. You can see my projects at [josephrz2025-ui.github.io](https://josephrz2025-ui.github.io/) or contact me on LinkedIn.
